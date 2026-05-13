@@ -345,7 +345,7 @@ const Header = () => {
 
   return (
     <header className="sticky-nav" style={{ boxShadow: scrolled ? "0 2px 0 #111" : "none" }}>
-      <div style={{ maxWidth: "1400px", margin: "0 auto", padding: "0 24px", display: "flex", alignItems: "center", justifyContent: "space-between", height: "60px" }}>
+      <div style={{ padding: "0 24px", display: "flex", alignItems: "center", justifyContent: "space-between", height: "60px" }}>
         <a href="#" style={{ textDecoration: "none", color: "#111", fontFamily: "'Space Grotesk', sans-serif", fontWeight: 700, fontSize: "22px", letterSpacing: "-0.02em" }}>
           A.P.<span style={{ color: "#FF3333" }}>/</span>
         </a>
@@ -479,7 +479,7 @@ const Hero = () => {
 // ─── ABOUT ───────────────────────────────────────────────────────────────────
 const About = () => (
   <section id="about" style={{ borderBottom: "3px solid #111", padding: "80px 32px" }}>
-    <div style={{ maxWidth: "1400px", margin: "0 auto" }}>
+    <div>
       <div className="section-num" style={{ marginBottom: "12px" }}>[01] ABOUT</div>
       <div style={{ display: "grid", gridTemplateColumns: "1fr auto", alignItems: "start", marginBottom: "32px" }}>
         <h2 className="display-heading" style={{ fontSize: "clamp(40px, 7vw, 96px)" }}>A BUILDER WHO<br />SHIPS INTO PROD.</h2>
@@ -561,7 +561,7 @@ const ossData = [
 
 const OSSSection = () => (
   <section id="oss" style={{ borderBottom: "3px solid #111", padding: "80px 32px" }}>
-    <div style={{ maxWidth: "1400px", margin: "0 auto" }}>
+    <div>
       <div className="section-num" style={{ marginBottom: "12px" }}>[02] OPEN SOURCE</div>
       <div style={{ display: "grid", gridTemplateColumns: "1fr auto", alignItems: "start", marginBottom: "32px" }}>
         <h2 className="display-heading" style={{ fontSize: "clamp(36px, 6.5vw, 88px)" }}>OSS, IN THE LOAD-<br />BEARING WALLS.</h2>
@@ -633,7 +633,7 @@ const PRSection = () => {
 
   return (
     <section id="prs" style={{ borderBottom: "3px solid #111", padding: "80px 32px" }}>
-      <div style={{ maxWidth: "1400px", margin: "0 auto" }}>
+      <div>
         <div className="section-num" style={{ marginBottom: "12px" }}>[03] FEATURED PULL REQUESTS</div>
         <div style={{ display: "grid", gridTemplateColumns: "1fr auto", alignItems: "start", marginBottom: "32px" }}>
           <h2 className="display-heading" style={{ fontSize: "clamp(36px, 6vw, 80px)" }}>SHIPPED. MERGED.<br />INVOKED.</h2>
@@ -727,7 +727,7 @@ const projects = [
 
 const ProjectsSection = () => (
   <section id="projects" style={{ borderBottom: "3px solid #111", padding: "80px 32px" }}>
-    <div style={{ maxWidth: "1400px", margin: "0 auto" }}>
+    <div>
       <div className="section-num" style={{ marginBottom: "12px" }}>[04] PROJECTS</div>
       <div style={{ display: "grid", gridTemplateColumns: "1fr auto", alignItems: "start", marginBottom: "32px" }}>
         <h2 className="display-heading" style={{ fontSize: "clamp(36px, 6vw, 80px)" }}>THINGS I<br />HAVE BUILT.</h2>
@@ -784,7 +784,7 @@ const skillGroups = [
 
 const SkillsSection = () => (
   <section id="skills" style={{ borderBottom: "3px solid #111", padding: "80px 32px" }}>
-    <div style={{ maxWidth: "1400px", margin: "0 auto" }}>
+    <div>
       <div className="section-num" style={{ marginBottom: "12px" }}>[05] SKILLS</div>
       <h2 className="display-heading" style={{ fontSize: "clamp(36px, 6vw, 80px)", marginBottom: "40px" }}>THE STACK,<br />OPEN ON THE TABLE.</h2>
       <div style={{ borderTop: "2px solid #111", paddingTop: "40px", display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0" }}>
@@ -814,7 +814,7 @@ const communityItems = [
 
 const CommunitySection = () => (
   <section id="community" style={{ borderBottom: "3px solid #111", padding: "80px 32px" }}>
-    <div style={{ maxWidth: "1400px", margin: "0 auto" }}>
+    <div>
       <div className="section-num" style={{ marginBottom: "12px" }}>[06] COMMUNITY / IRL</div>
       <h2 className="display-heading" style={{ fontSize: "clamp(36px, 6vw, 80px)", marginBottom: "40px" }}>HACKATHONS,<br />RUNS, ROOMS.</h2>
       <div style={{ borderTop: "2px solid #111", paddingTop: "40px", display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "0" }}>
@@ -842,7 +842,7 @@ const CommunitySection = () => (
 // ─── CONTACT ─────────────────────────────────────────────────────────────────
 const ContactSection = () => (
   <section id="contact" style={{ padding: "80px 32px 0" }}>
-    <div style={{ maxWidth: "1400px", margin: "0 auto" }}>
+    <div>
       <div className="section-num" style={{ marginBottom: "12px" }}>[07] CONTACT</div>
       <div style={{ borderBottom: "2px solid #111", paddingBottom: "64px" }}>
         <h2 className="display-heading" style={{ fontSize: "clamp(40px, 8vw, 110px)", marginBottom: "56px" }}>LET'S BUILD<br />SOMETHING<br /><span style={{ WebkitTextStroke: "3px #111", color: "transparent" }}>WEIRD.</span></h2>
